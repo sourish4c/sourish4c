@@ -5,7 +5,7 @@ mostly on AWS (6x certified). I automate with Terraform, Ansible, Python and Jen
 the self-hosted tools I wanted and could not find. Lately a lot of that work is AI: RAG pipelines,
 GenAI integrations and agentic workflows, mostly kept in private repos.
 
-**[Container Manager](https://sourish4c.github.io/container-manager/)** is the current one: a dashboard for
+**[Container Manager](https://github.com/sourish4c/container-manager)** is the current one: a dashboard for
 Docker hosts and Kubernetes clusters that works over SSH, so nothing is installed on the machines it
 manages. One container, one SQLite file, MIT licensed, and it stays free.
 
