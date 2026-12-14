@@ -1,4 +1,4 @@
-### Sourish Bhattacharya
+### Hi! I'm Sourish
 
 Solutions architect with 15+ years across systems, networking, security and cloud infrastructure,
 mostly on AWS (6x certified). I automate with Terraform, Ansible, Python and Jenkins, and I build
@@ -36,4 +36,4 @@ manages. One container, one SQLite file, MIT licensed, and it stays free.
 - [jenkins-kb](https://github.com/sourish4c/jenkins-kb): Jenkins pipeline notes I keep needing
 - `helm`: a scratch chart repository from 2022
 
-If any of this is useful, an issue saying what does not work is worth more to me than a star.
+Honestly, if you try it and hit a snag, filing a quick issue about what doesn't work means a lot more to me than a star.
